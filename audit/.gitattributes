@@ -1,2 +1,0 @@
-# Preserve evidence bytes and SHA256 on Windows, Linux, and macOS.
-* -text whitespace=cr-at-eol
